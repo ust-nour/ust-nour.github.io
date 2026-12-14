@@ -1,0 +1,57 @@
+name: files manifest
+
+# Regenerates files.json whenever something is added to files/.
+# It only reacts to pushes that touch files/, and it refuses to commit when the
+# manifest would not change, so it cannot loop on its own commit.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'files/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: files-manifest
+  cancel-in-progress: true
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build files.json
+        run: |
+          python3 - <<'PY'
+          import json, os
+
+          files = []
+          for root, dirs, names in os.walk('files'):
+              dirs.sort()
+              for name in sorted(names):
+                  if name.startswith('.') or name.lower().startswith('readme'):
+                      continue
+                  path = os.path.join(root, name).replace('\\', '/')
+                  files.append({'name': name, 'path': path, 'size': os.path.getsize(path)})
+
+          files.sort(key=lambda item: item['path'])
+          with open('files.json', 'w', encoding='utf8') as handle:
+              json.dump({'files': files}, handle, ensure_ascii=False, indent=1, sort_keys=True)
+              handle.write('\n')
+          print(f'{len(files)} files')
+          PY
+
+      - name: Commit only when the manifest changed
+        run: |
+          if git diff --quiet -- files.json; then
+            echo "manifest unchanged, nothing to commit"
+            exit 0
+          fi
+          git config user.name "ust-nour manifest bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add files.json
+          git commit -m "chore: refresh files.json"
+          git push
