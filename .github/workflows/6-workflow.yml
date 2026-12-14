@@ -26,7 +26,7 @@ jobs:
       - name: Build files.json
         run: |
           python3 - <<'PY'
-          import json, os
+          import json, os, re
 
           files = []
           for root, dirs, names in os.walk('files'):
@@ -35,7 +35,11 @@ jobs:
                   if name.startswith('.') or name.lower().startswith('readme'):
                       continue
                   path = os.path.join(root, name).replace('\\', '/')
-                  files.append({'name': name, 'path': path, 'size': os.path.getsize(path)})
+                  # GitHub's web uploader prefixes a counter when a name already
+                  # exists; the site keys a file by its name, so drop it here and
+                  # keep the real path for downloads.
+                  clean = re.sub(r'^\d+-(?=[^\d])', '', name)
+                  files.append({'name': clean, 'path': path, 'size': os.path.getsize(path)})
 
           files.sort(key=lambda item: item['path'])
           with open('files.json', 'w', encoding='utf8') as handle:
