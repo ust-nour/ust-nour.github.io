@@ -1,0 +1,41 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 760 >>
+stream
+BT /F1 14 Tf 54 742 Td (UST LECTURE PLATFORM - SAMPLE LECTURE FILE) Tj ET
+BT /F1 11 Tf 54 716 Td (Course: Physics 1 (PHYS101)) Tj ET
+BT /F1 12 Tf 54 696 Td (Summary: Waves and Radiation) Tj ET
+BT /F1 9 Tf 54 676 Td (------------------------------------------------------------------------------) Tj ET
+BT /F1 10.5 Tf 54 648 Td (1. Ultrasound wave propagation and attenuation.) Tj ET
+BT /F1 10.5 Tf 54 626 Td (2. X-ray attenuation coefficients.) Tj ET
+BT /F1 10.5 Tf 54 604 Td (3. Formula sheet for the midterm exam.) Tj ET
+BT /F1 10.5 Tf 54 582 Td (4. Two solved past-paper questions.) Tj ET
+BT /F1 8.5 Tf 54 84 Td (University of Science and Technology (UST)) Tj ET
+BT /F1 8.5 Tf 54 68 Td (Sample document generated for the v2 preview and download path.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001052 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1122
+%%EOF

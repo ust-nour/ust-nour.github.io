@@ -1,0 +1,18 @@
+{
+  "name": "منصة UST للمحاضرات",
+  "short_name": "UST",
+  "description": "محاضرات ومقررات وملفات جامعة العلوم والتقنية في مسار واحد: التخصص ثم السنة ثم الفصل ثم المادة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F7FA",
+  "theme_color": "#0B2545",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
