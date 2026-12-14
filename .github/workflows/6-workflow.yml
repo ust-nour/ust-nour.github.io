@@ -35,9 +35,6 @@ jobs:
                   if name.startswith('.') or name.lower().startswith('readme'):
                       continue
                   path = os.path.join(root, name).replace('\\', '/')
-                  # GitHub's web uploader prefixes a counter when the name already
-                  # exists; the site keys a file by its name, so drop it here and
-                  # keep the real path for downloads.
                   clean = re.sub(r'^\d+-(?=[^\d])', '', name)
                   files.append({'name': clean, 'path': path, 'size': os.path.getsize(path)})
 
