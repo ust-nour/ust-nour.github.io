@@ -1,11 +1,6 @@
 {
  "files": [
   {
-   "name": "3-sub_calc__المحاضرة 4 - Lecture Four.pdf",
-   "path": "files/3-sub_calc__المحاضرة 4 - Lecture Four.pdf",
-   "size": 2018083
-  },
-  {
    "name": "7-files-readme.md",
    "path": "files/7-files-readme.md",
    "size": 1232
@@ -24,6 +19,11 @@
    "name": "sub_calc__المحاضرة 3 - Lecture Three.pdf",
    "path": "files/sub_calc__المحاضرة 3 - Lecture Three.pdf",
    "size": 1617282
+  },
+  {
+   "name": "sub_calc__المحاضرة 4 - Lecture Four.pdf",
+   "path": "files/sub_calc__المحاضرة 4 - Lecture Four.pdf",
+   "size": 2018083
   },
   {
    "name": "sub_calc__المحاضرة 5 - Lecture Five.pdf",
