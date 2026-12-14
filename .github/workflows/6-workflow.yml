@@ -46,7 +46,7 @@ jobs:
 
       - name: Commit only when the manifest changed
         run: |
-          if git diff --quiet -- files.json; then
+          if [ -z "$(git status --porcelain -- files.json)" ]; then
             echo "manifest unchanged, nothing to commit"
             exit 0
           fi
