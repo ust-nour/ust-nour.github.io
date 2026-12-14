@@ -6,11 +6,6 @@
    "size": 2018083
   },
   {
-   "name": "6-sub_calc__المحاضرة 8 - Lecture 8.pdf",
-   "path": "files/6-sub_calc__المحاضرة 8 - Lecture 8.pdf",
-   "size": 571247
-  },
-  {
    "name": "7-files-readme.md",
    "path": "files/7-files-readme.md",
    "size": 1232
@@ -39,6 +34,11 @@
    "name": "sub_calc__المحاضرة 7 - Lecture 7.pdf",
    "path": "files/sub_calc__المحاضرة 7 - Lecture 7.pdf",
    "size": 1524140
+  },
+  {
+   "name": "sub_calc__المحاضرة 8 - Lecture 8.pdf",
+   "path": "files/sub_calc__المحاضرة 8 - Lecture 8.pdf",
+   "size": 571247
   }
  ]
 }
