@@ -1,9 +1,44 @@
 {
  "files": [
   {
+   "name": "1-sub_calc__المحاضرة 1 - Lecture One.pdf",
+   "path": "files/1-sub_calc__المحاضرة 1 - Lecture One.pdf",
+   "size": 1644693
+  },
+  {
+   "name": "2-sub_calc__المحاضرة 3 - Lecture Three.pdf",
+   "path": "files/2-sub_calc__المحاضرة 3 - Lecture Three.pdf",
+   "size": 1617282
+  },
+  {
+   "name": "3-sub_calc__المحاضرة 4 - Lecture Four.pdf",
+   "path": "files/3-sub_calc__المحاضرة 4 - Lecture Four.pdf",
+   "size": 2018083
+  },
+  {
+   "name": "4-sub_calc__المحاضرة 5 - Lecture Five.pdf",
+   "path": "files/4-sub_calc__المحاضرة 5 - Lecture Five.pdf",
+   "size": 1462140
+  },
+  {
+   "name": "5-sub_calc__المحاضرة 7 - Lecture 7.pdf",
+   "path": "files/5-sub_calc__المحاضرة 7 - Lecture 7.pdf",
+   "size": 1524140
+  },
+  {
+   "name": "6-sub_calc__المحاضرة 8 - Lecture 8.pdf",
+   "path": "files/6-sub_calc__المحاضرة 8 - Lecture 8.pdf",
+   "size": 571247
+  },
+  {
    "name": "7-files-readme.md",
    "path": "files/7-files-readme.md",
    "size": 1232
+  },
+  {
+   "name": "7-sub_calc__المحاضرة 9 - Lecture 9.pdf",
+   "path": "files/7-sub_calc__المحاضرة 9 - Lecture 9.pdf",
+   "size": 1680936
   }
  ]
 }
