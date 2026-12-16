@@ -41,6 +41,15 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // The catalogue is published as a file and changes when an admin saves, so it
+  // is never cached here: a cached copy would pin an old catalogue on the device
+  // while the database had moved on. The app keeps its own copy in local storage
+  // and checks the database's revision marker before trusting it.
+  if (url.pathname.endsWith('/catalog.json') || url.pathname.includes('/catalog/')) {
+    event.respondWith(fetch(request).catch(() => Response.error()));
+    return;
+  }
+
   // Hashed assets never change, so the cache answers first and the network
   // fills the cache for next time.
   event.respondWith(
