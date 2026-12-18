@@ -1,14 +1,14 @@
 {
- "version": 1797584797164,
- "generatedAt": "2026-12-18T09:07:50.106Z",
+ "version": 1797585402407,
+ "generatedAt": "2026-12-18T09:18:12.375Z",
  "counts": {
   "departments": 4,
   "specializations": 17,
   "academicYears": 34,
   "semesters": 68,
   "subjects": 27,
-  "programCourses": 64,
-  "lectures": 25,
+  "programCourses": 77,
+  "lectures": 33,
   "announcements": 2
  },
  "subjects": [
@@ -43,143 +43,143 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 58426,
-   "sha256": "46c20ab2bf53b650219be447604b2c216d0e0e508b9013cd722c088a54b4672e"
+   "bytes": 65923,
+   "sha256": "abb24775b8301fb8bb5b8498a6728989b61c57a0fc2ed330c610768070f41f7d"
   },
   {
    "path": "catalog/subject-sub_anatomy.json",
    "bytes": 1687,
-   "sha256": "33dce5f1df4836ca57a6698e42ab739fbe508cde62b38db2509d7d08131d42b7"
+   "sha256": "7d3b4bd2c112fccc504dd8a28d636e854a3c53793bc1f1de8e0b2bc1b0721def"
   },
   {
    "path": "catalog/subject-sub_arch_built.json",
    "bytes": 1659,
-   "sha256": "a7fccb8ad386d4acc49e8aab707260aae84f55ce2cffa124ed6b1a98c1e41675"
+   "sha256": "f75b57cae09668a02294934470dd8f064b5c27d3ba060a3456c0e36847e8f68b"
   },
   {
    "path": "catalog/subject-sub_arch_construction.json",
    "bytes": 1649,
-   "sha256": "b7e4d235b4fd97096ecf5b7cfa5b52b436f9988904164f999a09d9654c2db321"
+   "sha256": "d304cc88f5893d8ddb8a65b10f1b35db6c860dc2fcc8a2d605bbb7c0ddbb0d13"
   },
   {
    "path": "catalog/subject-sub_arch_drawing.json",
    "bytes": 2067,
-   "sha256": "f89a2dea08ec73ae719391b857f88ce22dddc00b54060ea67b4bbd0505cdc236"
+   "sha256": "c8ad9ae4bd9a5fb488920dd3a92ec9c3f89f0097d0e9591d2cffe69de1d1f0d2"
   },
   {
    "path": "catalog/subject-sub_arch_freehand.json",
    "bytes": 1693,
-   "sha256": "29849978537777070068b2e7a1a3ae2aab117493378ace002e57db20cc2a6745"
+   "sha256": "3b421a88e1dd943d5237ac1b2534df1c5782d7c71b16bf784d65fd7580ff2206"
   },
   {
    "path": "catalog/subject-sub_arch_geometry.json",
    "bytes": 1675,
-   "sha256": "e8df636cb95b750fb359d9d767e12af9bf33e370d9af0dc6a76528ce8f09716c"
+   "sha256": "cd07a786a2ff758b0b11a03af65d594a333d08364184dde64ffc273c5462a21d"
   },
   {
    "path": "catalog/subject-sub_arch_histtheory.json",
    "bytes": 1710,
-   "sha256": "8f42c8aadc4a03bb16ea32981476abd36931638ea2912a4d7a30f06943b39afe"
+   "sha256": "063ebe48c7f286d6b9c9f4f518b402c1b03ebe13ab70d8b0a3a653c21d726b62"
   },
   {
    "path": "catalog/subject-sub_arch_islamic.json",
    "bytes": 1682,
-   "sha256": "4903e1c78c0dae203ede8d1b57d20e515153c712a4f57aeb4569967b0ab27a62"
+   "sha256": "637831ceffa8dba55639c027c47759705d670b37e8826f3414811b4860167ebb"
   },
   {
    "path": "catalog/subject-sub_arch_materials.json",
    "bytes": 1643,
-   "sha256": "67fc9b9403a322668cec7f5680416ea656e1c41e38736c775435dcb968bb584d"
+   "sha256": "4f8c93f64702a613de77ff046c01cea2d04f52a1070660e5d9a75bf4ebff95eb"
   },
   {
    "path": "catalog/subject-sub_arch_math.json",
    "bytes": 1641,
-   "sha256": "d088224ac11cd4edc5d8e4866d02ed740a39c46b637ae87c8b070a977d4b1544"
+   "sha256": "1132ee73420b0e327a569bddac4dc5d39a3895788b7ee10e429d38ef37b450ac"
   },
   {
    "path": "catalog/subject-sub_arch_struct1.json",
    "bytes": 1706,
-   "sha256": "ae21138cd3623c778dd1f930f5590aae68776039f8f1b3eda2a5be10c7b858aa"
+   "sha256": "8310856552e1939e8e6c2fc515ca3738de9fde6bc64b59cfb1731d5f70322d38"
   },
   {
    "path": "catalog/subject-sub_arch_struct2.json",
    "bytes": 1678,
-   "sha256": "7a79fd46e94668c8c7d46964a4ce9b79db7719fb672814b5386c823549bfc5a8"
+   "sha256": "21248024fa8ebb01d1b38f11b754a32fcb494b936d02416a7b0bcc4c61b6a8de"
   },
   {
    "path": "catalog/subject-sub_arch_tech_english.json",
    "bytes": 1703,
-   "sha256": "9af0be40e2d5001c1ef0626caa84cec7565f7982f0e49b5cc3de9bc0c57a99b5"
+   "sha256": "388ad91d3671a7c78b9af2053e2c952057584bf0d897f5db8778827ab445638e"
   },
   {
    "path": "catalog/subject-sub_arch_usthistory.json",
    "bytes": 1705,
-   "sha256": "2c0c6a6c0bbc3c1b77b033596ba2af3d7ff98dc011c1fba200d7f01040ed99b3"
+   "sha256": "7c32ff13a05293c705e9030b61a93dd61fe63f1d34ae6ceee84291f518e96c55"
   },
   {
    "path": "catalog/subject-sub_bio.json",
    "bytes": 6034,
-   "sha256": "69d918dc42e08ebae682d44c0b6bf5c6d881f68d08536c25931d1a2b519a84ee"
+   "sha256": "43b789b0b9471bae4461205ceb0661721fbec712f7f4a045f99b2ee846a87618"
   },
   {
    "path": "catalog/subject-sub_calc.json",
    "bytes": 2407,
-   "sha256": "7a6175050d2929a1dc8bfd13982506a22c9c05c850045c170eadd01bc24ee1cf"
+   "sha256": "5a26abb120b4db9e1003c3569541ca0feaf367cc3fe42df1beef81c5a6304e1d"
   },
   {
    "path": "catalog/subject-sub_calc2.json",
    "bytes": 6140,
-   "sha256": "df42df19175e56fdc2a59c9f9c0a8b350117ca5b2b4e9ffb6f7c8670b229123a"
+   "sha256": "ce1f7c48581f20c7ea16d5acbe74cc1f85f5fc61724a9f23655aab1040c6effd"
   },
   {
    "path": "catalog/subject-sub_chem.json",
    "bytes": 2418,
-   "sha256": "afa507d7354579439f2fdbec4299bbc82ca0d03acb28d54ab6621fb28a5e6bc7"
+   "sha256": "94a212bf82921d0a82de33f7865ee8ab5dbf5860195931e9528ba984d5e7bda9"
   },
   {
    "path": "catalog/subject-sub_civil_mech.json",
    "bytes": 1667,
-   "sha256": "6b04acb4fc45b01535afc28833175d6c8f6c77ca9b2f00cf0f2d0c9a54f29f41"
+   "sha256": "c4bc6903764b9e1a162477a2f1cdce6eda73b7c8a009e64a98b0cf7c17a6e488"
   },
   {
    "path": "catalog/subject-sub_comp.json",
    "bytes": 14181,
-   "sha256": "2cef634a78f8633c94d6afc1621fb91824816f4f43610024af085af4518c3821"
+   "sha256": "6b18d2b3cda96f48a9b46199786465c6f58fe7ce7bbbc83b386e029dd342dd30"
   },
   {
    "path": "catalog/subject-sub_ds.json",
    "bytes": 2629,
-   "sha256": "f010648a48e7b8086ca2974a474ade2c09382861376198b6dc0fc63883e614e5"
+   "sha256": "90a300df987c77daf811cc383fd77bf48d0153fc261b9ecf1b982ec76b74a365"
   },
   {
    "path": "catalog/subject-sub_eng1.json",
    "bytes": 8502,
-   "sha256": "5ac7da26b59250f3b26478a7734cb456f494c88e57f74ea8d32d2ad9944b6710"
+   "sha256": "0c878e1ff08424e8d7c13cbaa02f818a49d7a86f96727eab4b57a08fe6366938"
   },
   {
    "path": "catalog/subject-sub_eng2.json",
    "bytes": 8223,
-   "sha256": "a5844792f65467137bc154466c77d372cd6244e09413f460485440eecb1be6e0"
+   "sha256": "fa612810bb5188667854296231189e61888405487fe28c1de2a6f133f4392a49"
   },
   {
    "path": "catalog/subject-sub_linear.json",
    "bytes": 2653,
-   "sha256": "e529eb582b2f6d056be1a943bb2cdcbe8c60ad841e89495b7e3150af8dae0e39"
+   "sha256": "ce075e82bcfa78abcbe3531bf0bca5a5f25ff53aa01447f72ba09aea1b54116b"
   },
   {
    "path": "catalog/subject-sub_phys.json",
    "bytes": 3159,
-   "sha256": "5cafa61ebb942faff7e5e97617b9e32fd73ad61ff893a2b9e483358be9ae6e5b"
+   "sha256": "6d716f339866aa593fe148043c409ab0875e0bc3d9fce2134599c16c79db4f82"
   },
   {
    "path": "catalog/subject-sub_survey.json",
    "bytes": 1673,
-   "sha256": "9a02c427ec63e6ac3f014f3defc676b1ad3f488d1d8ee7d8c96b7a25bd02ffa5"
+   "sha256": "745086db56a9fbb5b2e21f7089d84f2c001b9930c252cdc885c60319a3e34009"
   },
   {
    "path": "catalog/subject-sub_techhist.json",
-   "bytes": 4174,
-   "sha256": "275b0a956b287801923d15400433c91e4d34184ecc4d0f256a399e284306a8be"
+   "bytes": 18477,
+   "sha256": "5c1634fa86b70c347d062e5481bd2f73b332e90d1656d40893e4c9ff0f64e995"
   }
  ]
 }
