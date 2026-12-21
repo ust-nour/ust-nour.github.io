@@ -1,5 +1,5 @@
 {
- "version": 1797711374723,
+ "version": 1797862878751,
  "generatedAt": "2026-12-20T21:14:09.418Z",
  "counts": {
   "departments": 4,
@@ -46,8 +46,8 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 100171,
-   "sha256": "e7152597a3cb4647ded50b99bca65a750edd8f2e01cc18490b4ec351cc4f821f"
+   "bytes": 106743,
+   "sha256": "8bdae4598017d55e9db1f3ec27037d76f572917943143a2c59d3b3800ad79b0e"
   },
   {
    "path": "catalog/subject-sub_analytic_geo.json",
