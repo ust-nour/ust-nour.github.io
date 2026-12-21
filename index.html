@@ -60,17 +60,28 @@
       })();
     </script>
     <link rel="preload" as="font" type="font/woff2" href="./fonts/cairo-arabic.woff2" crossorigin />
-    <script type="module" crossorigin src="./index-pym3wUi9.js"></script>
+    <script type="module" crossorigin src="./index-C_AMmoxz.js"></script>
     <link rel="modulepreload" crossorigin href="./rolldown-runtime-BLXQ4ufn.js">
-    <link rel="modulepreload" crossorigin href="./icons-B4aKFJRY.js">
-    <link rel="modulepreload" crossorigin href="./react-DiFUJ8kb.js">
+    <link rel="modulepreload" crossorigin href="./icons-Twfj6vA2.js">
+    <link rel="modulepreload" crossorigin href="./react-MrEKJUf7.js">
     <link rel="modulepreload" crossorigin href="./fb-auth-B5_68Jse.js">
     <link rel="modulepreload" crossorigin href="./fb-core-DgWBKzAf.js">
     <link rel="modulepreload" crossorigin href="./firebaseConfig-Bu4IGKpy.js">
     <link rel="modulepreload" crossorigin href="./vendor-Bg7v-epg.js">
-    <link rel="stylesheet" crossorigin href="./index-BNnKvzXT.css">
+    <link rel="stylesheet" crossorigin href="./index-D1cGniEL.css">
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      /* The app routes on the hash, so a plain path such as /contact would land
+         on the home page. Turn it into its hash route before the app boots, so
+         a shared link opens the page it names. */
+      (function () {
+        var path = location.pathname;
+        if (path && path !== '/' && !location.hash) {
+          location.replace('/#' + path + location.search);
+        }
+      })();
+    </script>
   </body>
 </html>
