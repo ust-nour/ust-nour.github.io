@@ -4,8 +4,8 @@
  "counts": {
   "departments": 4,
   "specializations": 17,
-  "academicYears": 34,
-  "semesters": 68,
+  "academicYears": 52,
+  "semesters": 104,
   "subjects": 30,
   "programCourses": 119,
   "lectures": 89,
@@ -46,8 +46,8 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 107395,
-   "sha256": "fd13ab2235144dec152cb5111b2a5141d12ce44cadfb30a0ad16f08db4f329b5"
+   "bytes": 115435,
+   "sha256": "79379181ac30edbf56c96902b9e26a76a70e6bb8da7f05269d345e347dcfb865"
   },
   {
    "path": "catalog/subject-sub_analytic_geo.json",
