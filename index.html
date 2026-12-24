@@ -35,21 +35,50 @@
             "@type": "WebSite",
             "@id": "https://ust-nour.github.io/#website",
             "url": "https://ust-nour.github.io/",
-            "name": "منصة UST — ملفات ومحاضرات الكليات",
-            "alternateName": ["UST Nour", "UST.Nour", "منصة UST للمحاضرات", "UST Lectures"],
+            "name": "UST Nour",
+            "alternateName": [
+              "منصة UST للمحاضرات",
+              "منصة UST — ملفات ومحاضرات الكليات",
+              "UST.Nour",
+              "UST Lectures"
+            ],
             "inLanguage": "ar",
             "description": "منصة مستقلة لمحاضرات ومقررات وملفات طلاب جامعة العلوم والتقانة: أقسام وتخصصات وسنوات وفصول ومواد، مجانية وتعمل على الهاتف. ليست البوابة الرسمية للجامعة.",
-            "publisher": { "@id": "https://ust-nour.github.io/#organization" }
+            "publisher": { "@id": "https://ust-nour.github.io/#organization" },
+            "copyrightHolder": { "@id": "https://ust-nour.github.io/#person" }
           },
           {
             "@type": "Organization",
             "@id": "https://ust-nour.github.io/#organization",
-            "name": "جامعة العلوم والتقنية — منصة UST",
+            "name": "UST Nour",
+            "alternateName": [
+              "منصة UST للمحاضرات",
+              "منصة UST — محاضرات نور ومحاضرات التقانة"
+            ],
             "url": "https://ust-nour.github.io/",
-            "logo": "https://ust-nour.github.io/icons/icon-512.png",
-            "founder": { "@type": "Person", "name": "محمد نور", "alternateName": "Mohammed Nour" },
-            "copyrightHolder": { "@type": "Person", "name": "محمد نور", "alternateName": "Mohammed Nour" },
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://ust-nour.github.io/icons/icon-512.png",
+              "width": 512,
+              "height": 512
+            },
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://ust-nour.github.io/icons/share-1200x630.png",
+              "width": 1200,
+              "height": 630
+            },
+            "description": "منصة أكاديمية مستقلة تجمع محاضرات ومقررات وملفات جامعة العلوم والتقانة في مسار واحد: القسم ثم التخصص ثم السنة ثم الفصل ثم المادة.",
+            "inLanguage": "ar",
+            "founder": { "@id": "https://ust-nour.github.io/#person" },
+            "copyrightHolder": { "@id": "https://ust-nour.github.io/#person" },
             "address": { "@type": "PostalAddress", "addressCountry": "SD" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://ust-nour.github.io/#person",
+            "name": "محمد نور",
+            "alternateName": "Mohammed Nour"
           }
         ]
       }
