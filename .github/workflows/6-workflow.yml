@@ -3,11 +3,9 @@ name: files manifest
 # Regenerates files.json whenever something is added to files/.
 # It only reacts to pushes that touch files/, and it refuses to commit when the
 # manifest would not change, so it cannot loop on its own commit.
+# Manual only: a commit to this repository is served live, so nothing here runs
+# on its own. Regenerating the manifest is a deliberate action.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'files/**'
   workflow_dispatch:
 
 permissions:
