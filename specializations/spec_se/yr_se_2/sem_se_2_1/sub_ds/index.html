@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B2545" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="UST Nour" />
+    <meta property="og:title" content="UST Nour | منصة المحاضرات والملفات الأكاديمية" />
+    <meta property="og:description" content="محاضرات ومقررات وملفات طلاب جامعة العلوم والتقانة، مرتّبة بالقسم ثم التخصص ثم السنة ثم الفصل. منصة مستقلة، مجانية، تعمل على الهاتف." />
+    <meta property="og:url" content="https://ust-nour.github.io/" />
+    <meta property="og:locale" content="ar_SD" />
+    <meta property="og:image" content="https://ust-nour.github.io/icons/share-1200x630.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="منصة UST — محاضرات ومقررات جامعة العلوم والتقانة" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="UST Nour" />
+    <meta name="twitter:title" content="UST Nour | منصة المحاضرات والملفات الأكاديمية" />
+    <meta name="twitter:description" content="محاضرات ومقررات وملفات طلاب جامعة العلوم والتقانة، مرتّبة بالقسم ثم التخصص ثم السنة ثم الفصل." />
+    <meta name="twitter:image" content="https://ust-nour.github.io/icons/share-1200x630.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="UST" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://ust-nour.github.io/#website",
+            "url": "https://ust-nour.github.io/",
+            "name": "UST Nour",
+            "alternateName": [
+              "منصة UST للمحاضرات",
+              "منصة UST — ملفات ومحاضرات الكليات",
+              "UST.Nour",
+              "UST Lectures"
+            ],
+            "inLanguage": "ar",
+            "description": "منصة مستقلة لمحاضرات ومقررات وملفات طلاب جامعة العلوم والتقانة: أقسام وتخصصات وسنوات وفصول ومواد، مجانية وتعمل على الهاتف. ليست البوابة الرسمية للجامعة.",
+            "publisher": { "@id": "https://ust-nour.github.io/#organization" },
+            "copyrightHolder": { "@id": "https://ust-nour.github.io/#person" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://ust-nour.github.io/#organization",
+            "name": "UST Nour",
+            "alternateName": [
+              "منصة UST للمحاضرات",
+              "منصة UST — محاضرات نور ومحاضرات التقانة"
+            ],
+            "url": "https://ust-nour.github.io/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://ust-nour.github.io/icons/icon-512.png",
+              "width": 512,
+              "height": 512
+            },
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://ust-nour.github.io/icons/share-1200x630.png",
+              "width": 1200,
+              "height": 630
+            },
+            "description": "منصة أكاديمية مستقلة تجمع محاضرات ومقررات وملفات جامعة العلوم والتقانة في مسار واحد: القسم ثم التخصص ثم السنة ثم الفصل ثم المادة.",
+            "inLanguage": "ar",
+            "founder": { "@id": "https://ust-nour.github.io/#person" },
+            "copyrightHolder": { "@id": "https://ust-nour.github.io/#person" },
+            "address": { "@type": "PostalAddress", "addressCountry": "SD" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://ust-nour.github.io/#person",
+            "name": "محمد نور",
+            "alternateName": "Mohammed Nour"
+          }
+        ]
+      }
+    </script>
+    <title>Data Structures · تراكيب البيانات (SE201) | UST Nour</title>
+    <meta
+      name="description"
+      content="منصة جامعة العلوم والتقنية لإدارة وعرض المحاضرات والمقررات والملفات الأكاديمية بطريقة ذكية ومنظمة."
+    />
+    <script>
+      /* Runs before the first paint: the saved choice, else the system's. */
+      (function () {
+        try {
+          var saved = localStorage.getItem('ust.theme');
+          var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        } catch (e) { document.documentElement.dataset.theme = 'light'; }
+      })();
+    </script>
+    <style>@font-face{font-family:Cairo;font-style:normal;font-weight:400 700;font-display:swap;src:url(./fonts/cairo-arabic.woff2)format("woff2");unicode-range:U+6??,U+750-77F,U+870-891,U+897-8E1,U+8E3-8FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:Cairo;font-style:normal;font-weight:400 700;font-display:swap;src:url(./fonts/cairo-latin.woff2)format("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2212,U+2215,U+FEFF,U+FFFD}:root{--boot-bg:#f2f4f9;--boot-ink:#191b2a;--boot-muted:#5c6379;--boot-accent:#8a6116;--boot-surface:#fff;--boot-line:#e3e7f0;--boot-mark:#191b2a}html[data-theme=dark]{--boot-bg:#0e1020;--boot-ink:#e8eaf3;--boot-muted:#9aa1b4;--boot-accent:#e0b65c;--boot-surface:#171a2c;--boot-line:#262b45;--boot-mark:#232840}html,body{background-color:var(--boot-bg);color:var(--boot-ink);-webkit-font-smoothing:antialiased;margin:0;padding:0;font-family:Cairo,ui-sans-serif,system-ui,sans-serif}#static-intro{box-sizing:border-box;text-align:right;max-width:720px;min-height:100dvh;margin:0 auto;padding:28px 20px 56px;font-size:15px;line-height:1.9}#static-intro .boot-brand{border-bottom:1px solid var(--boot-line);align-items:center;gap:10px;margin-bottom:18px;padding-bottom:18px;display:flex}#static-intro .boot-mark{background-color:var(--boot-mark);color:#fff;letter-spacing:.5px;direction:ltr;border-radius:12px;flex:none;justify-content:center;align-items:center;width:40px;height:40px;font-size:13px;font-weight:700;display:flex}#static-intro .boot-name{font-size:15px;font-weight:700;line-height:1.4;display:block}#static-intro .boot-sub{color:var(--boot-muted);font-size:12px;line-height:1.4;display:block}#static-intro h1{margin:0 0 10px;font-size:21px;font-weight:700;line-height:1.5}#static-intro h2{margin:26px 0 10px;font-size:16px;font-weight:700;line-height:1.5}#static-intro p{margin:0 0 12px}#static-intro .boot-lede{color:var(--boot-muted);font-size:14px}#static-intro ul{margin:0;padding:0;list-style:none}#static-intro li{background-color:var(--boot-surface);border:1px solid var(--boot-line);border-radius:14px;margin:0 0 10px;padding:12px 14px;font-size:14px;line-height:2}#static-intro a{color:var(--boot-accent);text-decoration:none}#static-intro .boot-links{border-top:1px solid var(--boot-line);margin-top:20px;padding-top:16px;font-size:14px}</style>
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/cairo-arabic.woff2" crossorigin />
+    <script type="module" crossorigin src="/index-a8Fv4KaR.js"></script>
+    <link rel="modulepreload" crossorigin href="/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="modulepreload" crossorigin href="/icons-Twfj6vA2.js">
+    <link rel="modulepreload" crossorigin href="/react-CspmFZnC.js">
+    <link rel="modulepreload" crossorigin href="/fb-auth-B5_68Jse.js">
+    <link rel="modulepreload" crossorigin href="/fb-core-DgWBKzAf.js">
+    <link rel="modulepreload" crossorigin href="/firebaseConfig-Bu4IGKpy.js">
+    <link rel="modulepreload" crossorigin href="/vendor-Bg7v-epg.js">
+    <link rel="stylesheet" crossorigin href="/index-CpfgGCx-.css">
+    <link rel="canonical" href="https://ust-nour.github.io/specializations/spec_se/yr_se_2/sem_se_2_1/sub_ds/" />
+    <meta property="og:url" content="https://ust-nour.github.io/specializations/spec_se/yr_se_2/sem_se_2_1/sub_ds/" />
+    <meta property="og:title" content="Data Structures · تراكيب البيانات (SE201) | UST Nour" />
+    <meta property="og:description" content="تصميم وتحليل الخوارزميات، الأشجار المتوازنة والرسوم البيانية." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"Data Structures · تراكيب البيانات","courseCode":"SE201","description":"تصميم وتحليل الخوارزميات، الأشجار المتوازنة والرسوم البيانية.","url":"https://ust-nour.github.io/specializations/spec_se/yr_se_2/sem_se_2_1/sub_ds/","provider":{"@type":"EducationalOrganization","name":"جامعة العلوم والتقنية"}}</script>
+  </head>
+  <body>
+    <div id="root">
+      <div id="static-intro" dir="rtl" lang="ar">
+      <div class="boot-brand">
+        <span class="boot-mark" aria-hidden="true">UST</span>
+        <span><span class="boot-name">منصة UST للمحاضرات</span><span class="boot-sub">جامعة العلوم والتقنية</span></span>
+      </div>
+      <p class="boot-links"><a href="/">الرئيسية</a> · <a href="/specializations/spec_civil/">الهندسة المدنية</a> · <a href="/specializations/spec_civil/yr_civil_1/">السنة الأولى</a> · <a href="/specializations/spec_civil/yr_civil_1/sem_civil_1_2/">الفصل الدراسي الثاني</a> · <a href="/specializations/spec_se/yr_se_2/sem_se_2_1/sub_ds/">Data Structures · تراكيب البيانات</a></p>
+      <h1>Data Structures · تراكيب البيانات</h1>
+      <p class="boot-lede">تصميم وتحليل الخوارزميات، الأشجار المتوازنة والرسوم البيانية.</p>
+      <ul><li>المحاضرة 1 — DataStructure_Lec1.pdf</li><li>المحاضرة 2 — DataStructure_Lec2.pdf</li><li>المحاضرة 3 — DataStructure_Lec3.pdf</li><li>المحاضرة 4 — DataStructure_Lec4.pdf</li><li>المحاضرة 5 — DataStructure_Lec5.pdf</li><li>المحاضرة 6 — DataStructure_Lec6.pdf</li><li>المحاضرة 7 — DataStructure_Lec7.pdf</li></ul>
+      <p class="boot-links"><a href="/search/">البحث في المقررات</a> · <a href="/contact/">تواصل معنا</a></p>
+    </div>
+    </div>
+    <script>
+      /* The app routes on the hash, so a plain path such as /contact would land
+         on the home page. Turn it into its hash route before the app boots, so
+         a shared link opens the page it names. */
+      (function () {
+        var path = location.pathname;
+        if (path && path !== '/' && !location.hash) {
+          location.replace('/#' + path + location.search);
+        }
+      })();
+    </script>
+  </body>
+</html>
