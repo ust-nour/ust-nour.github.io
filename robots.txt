@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://ust-nour.github.io/sitemap.xml
